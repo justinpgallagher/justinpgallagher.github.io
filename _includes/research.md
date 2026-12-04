@@ -1,7 +1,8 @@
 ### Publications
 
-- {:.pub_li} [Weathering an Unexpected Financial Shock: The Role of Federal Disaster Assistance on Household Finance and Business Survival](pdfs/tornadoes_JAERE_final.pdf) (with Daniel Hartley and Shawn Rohlin), Accepted by **_Journal of the Association of Environmental and Resource Economists_**
+- {:.pub_li} [Weathering an Unexpected Financial Shock: The Role of Federal Disaster Assistance on Household Finance and Business Survival](pdfs/tornadoes_JAERE_final.pdf) (with Daniel Hartley and Shawn Rohlin), **_Journal of the Association of Environmental and Resource Economists_** (2023), 10(2).
   - [Online Appendix](pdfs/tornadoes_JAERE_appendix_final.pdf)
+  - [Replication Files and Code](https://doi.org/10.7910/DVN/ROVENF)
 
 - {:.pub_li} [Criminal Deterrence when there are Offsetting Risks: Traffic Cameras, Vehicular Accidents, and Public Safety](pdfs/Gallagher-and-Fisher.pdf)
   (with Paul J. Fisher), **_American Economic Journal: Economic Policy_** (2020), 12(3), 202-37.
