@@ -66,11 +66,14 @@
 
 ### Working Papers
 
-- {:.pub_li} [Traffic Safety Program Evaluation: The Empirical Bayes Model and Mean Reversion Bias](pdfs/Empirical_Bayes_112323.pdf) (with Paul Fisher)
-  - [Presentation Slides (Transportation Research Board 2024)](pdfs/TRB_jan2024.pdf)
-
 - {:.pub_li} [Local Banking Institutions and Post-Disaster Recovery](https://www.chicagofed.org/publications/working-papers/2024/2024-17) (with Daniel Hartley)
   - Presentations: [Climate Risk Management Conference (2023)](pdfs/CRMC23.pdf), Federal Reserve (2023), NBER (2022), AEA (2020), AERE (2019)
+
+- {:.pub_li} [Urban Growth Boundaries and Development Density](pdfs/Bigelow_Gallagher_Nov2026) (with Daniel Bigelow)
+  - Presentations: AEA (2027), Montana State University Statistics Department (2026), UEA (2025), 
+    
+- {:.pub_li} [Traffic Safety Program Evaluation: The Empirical Bayes Model and Mean Reversion Bias](pdfs/Empirical_Bayes_112323.pdf) (with Paul Fisher)
+  - [Presentation Slides (Transportation Research Board 2024)](pdfs/TRB_jan2024.pdf)
 
 - {:.pub_li} [Retrospective Voting and Natural Disasters that Cause No Damage: Accounting for the Selective Reporting of Weather Damage](pdfs/Attentive_Electorate_012023.pdf)
   - [Presentation Slides (Vanderbilt University 2023)](pdfs/Vanderbilt_2023.pdf)
@@ -78,8 +81,7 @@
 
 ### Research in Progress
 
-- {:.pub_li} Urban Growth Boundaries, Housing Density, and Housing Prices (with Daniel Bigelow)
-- {:.pub_li} Bank Branching, Low-Income Lending, and the Household Finance of Economically Vulnerable Populations (with Garret Christensen)
+- {:.pub_li} Seasonal Fire Risk and Disaster Expectations (with Elliane Hall)
 
 ### Additional Research Media Coverage
 
